@@ -36,7 +36,10 @@ services:
 networks:
   traffic_lights:
     driver: bridge
-
+    ipam: 
+      config:
+      - subnet: 172.20.0.0/16
+        gatway: 172.20.0.1
 
 
 
